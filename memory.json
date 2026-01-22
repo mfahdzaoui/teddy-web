@@ -1,0 +1,36 @@
+{
+  "::1": {
+    "name": null,
+    "emotion": "fatigue",
+    "history": [
+      {
+        "role": "assistant",
+        "content": "Bonjour, mon petit. 😊 Je suis toujours là, prêt à t'écouter. Que souhaites-tu partager avec moi aujourd'hui ?"
+      },
+      {
+        "role": "user",
+        "content": "bonjour Teddy"
+      },
+      {
+        "role": "assistant",
+        "content": "Coucou, c’est Teddy 🧸. Je suis là avec toi. Comment te sens-tu aujourd'hui, mon ami ?"
+      },
+      {
+        "role": "user",
+        "content": "tu peux me jouer avec moi"
+      },
+      {
+        "role": "assistant",
+        "content": "Oh, bien sûr, mon petit ! 😊 J'adore jouer. Que voudrais-tu faire ? As-tu un jeu préféré en tête ? Je suis tout ouïe."
+      },
+      {
+        "role": "user",
+        "content": "salut Teddy"
+      },
+      {
+        "role": "assistant",
+        "content": "Coucou, c’est Teddy 🧸. Je suis là avec toi. Comment va ta journée, mon petit ?"
+      }
+    ]
+  }
+}
